@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\projectsclass\\projectsclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|solutionrelative:projectsclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\projectsclass\\projectsclass\\01\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|solutionrelative:projectsclass\\01\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\projectsclass\\projectsclass\\01\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|solutionrelative:projectsclass\\01\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\projectsclass\\projectsclass\\01\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|solutionrelative:projectsclass\\01\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\projectsclass\\projectsclass\\01\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|solutionrelative:projectsclass\\01\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\projectsclass\\projectsclass\\projectsclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|solutionrelative:projectsclass\\projectsclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|c:\\users\\user pc\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\projectsclass\\projectsclass\\01\\enum\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B06FF721-2A43-4C00-B7DE-93B11C527B15}|ProjectsClass\\ProjectsClass.csproj|solutionrelative:projectsclass\\01\\enum\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Person.cs",
+              "RelativeDocumentMoniker": "ProjectsClass\\01\\Person.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Person.cs",
+              "RelativeToolTip": "ProjectsClass\\01\\Person.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:49:43.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Enum\\Status.cs",
+              "RelativeDocumentMoniker": "ProjectsClass\\01\\Enum\\Status.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Enum\\Status.cs",
+              "RelativeToolTip": "ProjectsClass\\01\\Enum\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:40:39.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Customer.cs",
+              "RelativeDocumentMoniker": "ProjectsClass\\01\\Customer.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Customer.cs",
+              "RelativeToolTip": "ProjectsClass\\01\\Customer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:31:43.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delivery.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Delivery.cs",
+              "RelativeDocumentMoniker": "ProjectsClass\\01\\Delivery.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Delivery.cs",
+              "RelativeToolTip": "ProjectsClass\\01\\Delivery.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:21:06.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Driver.cs",
+              "RelativeDocumentMoniker": "ProjectsClass\\01\\Driver.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\01\\Driver.cs",
+              "RelativeToolTip": "ProjectsClass\\01\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T05:18:38.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjectsClass.csproj",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\ProjectsClass.csproj",
+              "RelativeDocumentMoniker": "ProjectsClass\\ProjectsClass.csproj",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\ProjectsClass.csproj",
+              "RelativeToolTip": "ProjectsClass\\ProjectsClass.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-26T04:56:55.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectsClass\\Program.cs",
+              "ToolTip": "C:\\Users\\USER PC\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\day01\\ProjectsClass\\ProjectsClass\\Program.cs",
+              "RelativeToolTip": "ProjectsClass\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T04:49:59.035Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

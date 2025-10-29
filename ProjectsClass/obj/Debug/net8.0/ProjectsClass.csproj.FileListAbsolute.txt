@@ -1,0 +1,15 @@
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\bin\Debug\net8.0\ProjectsClass.exe
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\bin\Debug\net8.0\ProjectsClass.deps.json
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\bin\Debug\net8.0\ProjectsClass.runtimeconfig.json
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\bin\Debug\net8.0\ProjectsClass.dll
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\bin\Debug\net8.0\ProjectsClass.pdb
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.AssemblyInfoInputs.cache
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.AssemblyInfo.cs
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.csproj.CoreCompileInputs.cache
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.sourcelink.json
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.dll
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\refint\ProjectsClass.dll
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.pdb
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ProjectsClass.genruntimeconfig.cache
+C:\Users\USER PC\OneDrive\سطح المكتب\day01\ProjectsClass\ProjectsClass\obj\Debug\net8.0\ref\ProjectsClass.dll
